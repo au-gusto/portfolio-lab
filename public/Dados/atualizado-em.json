@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03T21:20:13.878Z",
+  "atualizadoEm": "2026-12-04T10:55:24.956Z",
   "ativos": {
     "ultimoPregao": "2026-12-03",
     "tickers": 89
@@ -20,59 +20,59 @@
   "tickersSemDados": [
     {
       "ticker": "AZUL4",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "BRFS3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "CCRO3",
-      "ultimoPregaoReal": "2026-12-02"
-    },
-    {
-      "ticker": "CRFB3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "CPLE6",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
+    },
+    {
+      "ticker": "CRFB3",
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "ELET6",
-      "ultimoPregaoReal": "2026-12-02"
-    },
-    {
-      "ticker": "ELET3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "EMBR3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
+    },
+    {
+      "ticker": "ELET3",
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "JBSS3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "MRFG3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "NTCO3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "PETZ3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "RAIZ4",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "STBP3",
-      "ultimoPregaoReal": "2026-12-02"
+      "ultimoPregaoReal": "2026-12-03"
     }
   ],
   "aposentados": []
