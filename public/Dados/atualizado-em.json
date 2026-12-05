@@ -1,18 +1,18 @@
 {
-  "atualizadoEm": "2026-12-04T10:55:24.956Z",
+  "atualizadoEm": "2026-12-05T03:20:38.893Z",
   "ativos": {
-    "ultimoPregao": "2026-12-03",
+    "ultimoPregao": "2026-12-04",
     "tickers": 89
   },
   "ibrx100": {
-    "ultimoPregao": "2026-12-03",
+    "ultimoPregao": "2026-12-04",
     "tickers": 100
   },
   "cdi": {
-    "ultimoDia": "02/12/2026"
+    "ultimoDia": "03/12/2026"
   },
   "ibov": {
-    "ultimoPregao": "2026-12-03"
+    "ultimoPregao": "2026-12-04"
   },
   "indicesMensais": {
     "ultimoMes": "2026-10"
@@ -39,15 +39,15 @@
       "ultimoPregaoReal": "2026-12-03"
     },
     {
-      "ticker": "ELET6",
-      "ultimoPregaoReal": "2026-12-03"
-    },
-    {
       "ticker": "EMBR3",
       "ultimoPregaoReal": "2026-12-03"
     },
     {
       "ticker": "ELET3",
+      "ultimoPregaoReal": "2026-12-03"
+    },
+    {
+      "ticker": "ELET6",
       "ultimoPregaoReal": "2026-12-03"
     },
     {
