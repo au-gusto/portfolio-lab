@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-25T02:08:54.994Z",
+  "atualizadoEm": "2026-12-26T02:01:19.438Z",
   "ativos": {
     "ultimoPregao": "2026-12-23",
     "tickers": 89
@@ -31,15 +31,11 @@
       "ultimoPregaoReal": "2026-12-23"
     },
     {
-      "ticker": "CRFB3",
-      "ultimoPregaoReal": "2026-12-23"
-    },
-    {
       "ticker": "CPLE6",
       "ultimoPregaoReal": "2026-12-23"
     },
     {
-      "ticker": "EMBR3",
+      "ticker": "CRFB3",
       "ultimoPregaoReal": "2026-12-23"
     },
     {
@@ -48,6 +44,10 @@
     },
     {
       "ticker": "ELET6",
+      "ultimoPregaoReal": "2026-12-23"
+    },
+    {
+      "ticker": "EMBR3",
       "ultimoPregaoReal": "2026-12-23"
     },
     {
